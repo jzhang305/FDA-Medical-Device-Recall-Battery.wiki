@@ -1,1 +1,3 @@
-test
+# W
+* WCD: A wearable cardioverter defibrillator (WCD) is a non-invasive, external device for patients at risk of sudden cardiac arrest (SCA).[1] It allows physicians time to assess their patient's arrhythmic risk and see if their ejection fraction improves before determining the next steps in patient care. It is a leased device. A summary of the device, its technology and indications was published in 2017 and reviewed by the EHRA Scientific Documents Committee.
+[Wearable cardioverter defibrillator-wikipedia](https://en.wikipedia.org/wiki/Wearable_cardioverter_defibrillator)
